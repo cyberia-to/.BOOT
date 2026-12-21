@@ -140,7 +140,7 @@ def build_manifest(out_dir):
     files = sorted(f for f in os.listdir(out_dir) if os.path.isfile(f"{out_dir}/{f}") and f != "manifest.json")
     man = {"chain_id": "bostrom", "final_height": 25120712,
            "final_block_time": "2026-08-05T08:55:00Z",
-           "method": "https://github.com/cyberia-to/bootloader/tree/main/snapshot",
+           "method": "https://github.com/cyberia-to/.BOOT/tree/main/snapshot",
            "files": {}}
     for f in files:
         h = hashlib.sha256(open(f"{out_dir}/{f}", "rb").read()).hexdigest()
