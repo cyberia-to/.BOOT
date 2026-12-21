@@ -8,7 +8,7 @@ crystal-domain: cyber
 
 # the history of bostrom
 
-One page for the first life of bostrom: the cosmos chain that ran from 2021 to 2026 as the bootloader of [[cyber]]. It replaces the pages this repository carried about that chain. They are kept whole on the branch [`legacy/graph-pages`](https://github.com/cyberia-to/bostrom/tree/legacy/graph-pages).
+One page for the first life of bostrom: the cosmos chain that ran from 2021 to 2026 as the bootloader of [[cyber]]. It replaces the pages this repository carried about that chain. They are kept whole on the branch [`legacy/graph-pages`](https://github.com/cyberia-to/.BOOT/tree/legacy/graph-pages).
 
 Their names are the aliases of this page, so that a link made to any of them lands here. Three groups of names are deliberately not taken. A name another page of the graph already carries is left to it — `avatars`, `bootloader`, `cybernode`, `guides`, `tutorials`, `reference`, and of the modules `api`, `bandwidth`, `consensus`, `dmn`, `genesis`, `graph`, `grid`, `mint`, `rank`, `resources`, `wasm`; the module's own form (`bostrom/graph`) comes here instead. `bostrom` is the name of this repository itself and now opens its [readme](../README.md). And the bare numerals of `bostrom/2` and `bostrom/3` are left alone.
 
@@ -100,4 +100,4 @@ The papers that read the chain as an experiment stay in [`research/`](research/)
 
 ## where the old pages are
 
-On [`legacy/graph-pages`](https://github.com/cyberia-to/bostrom/tree/legacy/graph-pages), as they stood on 2026-11-22: the pages of the modules, the validators, the guides, the improvement proposals, the plan of a migration to rust and the specification of a virtual machine on graphics cards, both replaced by soft3. The chain's code is [go-cyber](https://github.com/cyberia-to/go-cyber).
+On [`legacy/graph-pages`](https://github.com/cyberia-to/.BOOT/tree/legacy/graph-pages), as they stood on 2026-11-22: the pages of the modules, the validators, the guides, the improvement proposals, the plan of a migration to rust and the specification of a virtual machine on graphics cards, both replaced by soft3. The chain's code is [go-cyber](https://github.com/cyberia-to/go-cyber).
