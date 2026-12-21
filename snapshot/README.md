@@ -21,7 +21,7 @@ every dataset is content-addressed on IPFS — pinned to Pinata **and** the cybe
 | pools.json | 30 liquidity pools: reserves + prices at halt |
 | delegations.csv, validators.json | staking |
 | pubkeys.csv | 61,675 account public keys (future claims) |
-| supply.json | total supply per denom |
+| supply.json | total supply per token |
 
 ## reproduce
 

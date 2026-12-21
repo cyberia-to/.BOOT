@@ -203,9 +203,9 @@ const CIDS = {
 const DESC = {
  "state_export.json.gz":"full chain state at halt (all modules) — gzip",
  "cyberlinks_indexed.csv.gz":"cyberlink graph rebuilt from block events: 2,949,732 links · bit-exact to the on-chain counter",
- "balances.csv":"every holder of every denom — liquid bank balances",
+ "balances.csv":"every holder of every token — liquid bank balances",
  "holdings.jsonl":"per-account breakdown: liquid · delegated · per-pool (LP decomposed into underlying tokens)",
- "prices.json":"boot rate per denom from snapshot pool reserves + pool compositions",
+ "prices.json":"boot rate per token from snapshot pool reserves + pool compositions",
  "passports_by_owner.json":"owner address → passport nicknames",
  "passports.jsonl":"47,837 moon passports: nickname · owner · resolver",
  "pools.json":"30 liquidity pools: reserves + prices at halt",
@@ -214,7 +214,7 @@ const DESC = {
  "pubkeys.csv":"61,675 account public keys (for future claims)",
 "particles_availability.json":"availability audit: 97.62% of all 3.14M particles complete to the last chunk (full 356.67 GB DAG walked, 17M blocks); 97.63% at root level",
  "missing_particles.txt.gz":"the 74,513 particle CIDs absent at audit time",
- "supply.json":"total supply per denom",
+ "supply.json":"total supply per token",
 };
 // same-origin file if present (fast), IPFS gateway as the permanent link
 const V="5"; // bump to bust browser caches when data format changes
