@@ -22,7 +22,7 @@ bostrom is the bootloader of [[cyber]]: the proving ground where every part of a
 | [audit/](audit/) | receipts: what was measured, with its date |
 | [docs/](docs/) | the history, the economy of BOOT, how to run a node, the research papers |
 
-The layout is the standard of a network repository, cybernode [`specs/network.md`](https://github.com/cyberia-to/cybernode/blob/main/specs/network.md). The twin is [space-pussy](https://github.com/cyberia-to/space-pussy), the network of PUSSY.
+The layout is the standard of a network repository, cybernode [`specs/network.md`](https://github.com/cyberia-to/cybernode/blob/main/specs/network.md). The twin is [.PUSSY](https://github.com/cyberia-to/.PUSSY), the network of PUSSY.
 
 ## the network in numbers
 
@@ -71,4 +71,4 @@ More in [run a node](docs/run-a-node.md).
 
 ## the old chain
 
-The pages this repository carried about the cosmos chain — its modules, validators, guides and improvement proposals — left the default branch on 2026-11-22 and are kept whole on the branch [`legacy/graph-pages`](https://github.com/cyberia-to/bostrom/tree/legacy/graph-pages). What the chain was, on one page: [history](docs/history.md).
+The pages this repository carried about the cosmos chain — its modules, validators, guides and improvement proposals — left the default branch on 2026-11-22 and are kept whole on the branch [`legacy/graph-pages`](https://github.com/cyberia-to/.BOOT/tree/legacy/graph-pages). What the chain was, on one page: [history](docs/history.md).
