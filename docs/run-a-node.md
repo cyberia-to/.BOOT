@@ -1,6 +1,6 @@
 # run a node
 
-What it takes to stand a node of bostrom, to mine on it and to look at it. The network is not launched. The launch being prepared is the one of pussy, and its rehearsal network is where the same commands can be tried today ([space-pussy](https://github.com/cyberia-to/.PUSSY/blob/main/docs/run-a-node.md)).
+What it takes to stand a node of bostrom, to mine on it and to look at it. The network is not launched. The launch being prepared is the one of pussy, and its rehearsal network is where the same commands can be tried today ([.PUSSY](https://github.com/cyberia-to/.PUSSY/blob/main/docs/run-a-node.md)).
 
 ## the binary
 
